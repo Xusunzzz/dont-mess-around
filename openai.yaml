@@ -1,0 +1,4 @@
+interface:
+  display_name: "Don't Mess Around / 不要乱搞"
+  short_description: "让科研数据转换保持直线、透明、少分支，并在真实报错后再诊断"
+  default_prompt: "Use $dont-mess-around to implement this research data transformation exactly as specified, with visible steps, concise progress output, and no invented fallback path."
