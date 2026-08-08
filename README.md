@@ -2,7 +2,7 @@
 
 A Codex skill for writing transparent, single-path research data code that follows the researcher's rules exactly.
 
-一个面向科研数据处理的 Codex skill：要求 AI 忠实执行研究者给出的转换规则，保持代码线性、透明、便于人工审核，不为了“保证跑通”而擅自增加备用处理路径。
+一个面向科研数据处理的 Codex skill：要求 AI 忠实执行研究者给出的转换规则，保持代码线性、透明、便于人工审核，不为了代码健壮而擅自增加备用处理路径。
 
 ## Why this skill exists / 为什么需要它
 
