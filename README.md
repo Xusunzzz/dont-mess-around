@@ -124,15 +124,6 @@ The skill controls **how Codex writes and debugs the code**. The task prompt mus
 
 这个 skill 负责约束“AI 应该怎样写代码和处理报错”；具体“数据应该怎样转换”，仍然需要由任务提示词说明。
 
-## Best suited for / 适用范围
-
-- exploratory scientific analysis;
-- Jupyter notebooks and R Markdown;
-- researcher-reviewed Python, R, Julia, or SQL scripts;
-- data cleaning, filtering, joining, reshaping, derivation, and summarization;
-- workflows where scientific transparency matters more than fault tolerance.
-
-它不应默认用于明确要求自动恢复、服务降级和生产级容错的系统。用户明确要求生产验证或备用路径时，以用户要求为准。
 
 ## Repository structure / 仓库结构
 
@@ -148,8 +139,3 @@ dont-mess-around/
 - `agents/openai.yaml`: display metadata and the default invocation prompt.
 - `README.md`: human-facing explanation and installation guide.
 
-## Important limitation / 重要限制
-
-This skill reduces the likelihood of hidden transformations and invented fallback behavior, but it does not replace scientific judgment or human code review.
-
-它能够减少隐藏转换和擅自容错，但不能代替研究判断，也不能代替人工代码审核。
